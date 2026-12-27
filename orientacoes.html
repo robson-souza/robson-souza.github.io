@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trabalhos de conclusão de curso e iniciações científicas orientados por Robson Silva de Souza, com temas e links.">
+    <title>Orientações acadêmicas | Robson Silva de Souza</title>
+    <meta property="og:title" content="Orientações acadêmicas | Robson Silva de Souza">
+    <meta property="og:description" content="Trabalhos de conclusão de curso e iniciações científicas orientados por Robson Silva de Souza, com temas e links.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Robson Silva de Souza">
+    <!-- Após publicação, adicionar og:url e og:image com URLs absolutas.
+         Imagem pronta: imagens/og-preview.png -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <script>
+        (() => {
+            let tema;
+            try { tema = localStorage.getItem("tema"); } catch {}
+            if (tema !== "escuro" && tema !== "claro") {
+                tema = window.matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+            }
+            document.documentElement.dataset.tema = tema;
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-catalogo="orientacoes">
+    <header class="cabecalho">
+        <div class="navegacao">
+            <a class="marca" href="index.html#inicio">Robson Souza</a>
+            <nav id="menu" aria-label="Navegação principal">
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#formacao">Formação</a>
+                <a href="index.html#pesquisa">Pesquisa</a>
+                <a href="publicacoes.html">Publicações</a>
+                <a href="index.html#ensino">Ensino</a>
+                <a href="orientacoes.html" aria-current="page">Orientações</a>
+                <a href="bancas.html">Bancas</a>
+                <a href="index.html#extensao">Extensão</a>
+            </nav>
+            <div class="acoes">
+                <button id="tema" type="button" aria-label="Alternar tema">☾</button>
+                <button id="menu-mobile" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pagina-catalogo">
+        <a class="voltar" href="index.html">← Início</a>
+        <h1>Orientações acadêmicas</h1>
+        <p>Trabalhos de conclusão de curso orientados, agrupados por título, ano e instituição.</p>
+        <div class="indicadores indicadores-catalogo">
+          <div class="indicador"><strong id="total-trabalhos">—</strong><span>Trabalhos distintos</span></div>
+          <div class="indicador"><strong id="total-registros">—</strong><span>Registros individuais</span></div>
+          <div class="indicador"><strong id="total-links">—</strong><span>Trabalhos com link</span></div>
+        </div>
+        <p class="nota">Temas identificados nos títulos e nos resumos dos trabalhos disponíveis.</p>
+        <section>
+          <h2>Distribuição anual</h2>
+          <div class="tabela-container">
+            <table class="tabela-academica tabela-resumo">
+              <thead><tr><th>Ano</th><th>Trabalhos</th><th>Registros individuais</th></tr></thead>
+              <tbody id="resumo-anual"></tbody><tfoot id="resumo-total"></tfoot>
+            </table>
+          </div>
+        </section>
+        <section>
+          <h2>Catálogo de trabalhos</h2>
+          <div class="filtros">
+            <label class="campo busca">Pesquisar<input type="search" id="busca" placeholder="Título, discente ou tema"></label>
+            <label class="campo">Ano<select id="ano"><option value="">Todos</option></select></label>
+            <label class="campo">Curso<select id="curso"><option value="">Todos</option></select></label>
+            <label class="campo">Tema<select id="tema-filtro"><option value="">Todos</option></select></label>
+            <button class="limpar" id="limpar" type="button">Limpar filtros</button>
+          </div>
+          <p class="nota resultado" id="resultado" aria-live="polite">Carregando dados…</p>
+          <div class="tabela-container catalogo-container">
+            <table class="tabela-academica catalogo">
+              <thead><tr><th>Nº</th><th>Ano</th><th>Curso</th><th>Discentes</th><th>Título do trabalho</th><th>Temas</th><th>Instituição</th><th>Publicação</th></tr></thead>
+              <tbody id="catalogo-linhas"></tbody>
+            </table>
+          </div>
+        </section>
+        <section id="ic"><h2>Iniciações científicas em andamento</h2><div class="cards duas" id="ic-lista"></div></section>
+    </main>
+    <footer>
+        <p>© <span id="ano-atual"></span> Robson Silva de Souza</p>
+        <div class="contatos-rodape">
+            <a href="mailto:robsonnddesouza@gmail.com">E-mail</a>
+            <a href="https://www.linkedin.com/in/robson-souza-70a30183/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://lattes.cnpq.br/6520605275818926" target="_blank" rel="noopener noreferrer">Currículo Lattes ↗</a>
+        </div>
+    </footer>
+</body>
+</html>

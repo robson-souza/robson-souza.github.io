@@ -1,0 +1,495 @@
+[
+  {
+    "ano": 2026,
+    "titulo": "Algoritmo de gerenciamento de microestímulos para redução de consumo compulsivo de vídeos em aplicativos",
+    "alunos": [
+      "Isabella Estevam Molina",
+      "Natyelle Stefania Pacheco Castro",
+      "Matheus Santos Datovo da Silva"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Bem-estar Digital",
+      "Algoritmos",
+      "Consumo Compulsivo de Vídeos",
+      "Microestímulos"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Análise da eficácia de blindagem eletromagnética passiva para proteção de dispositivos móveis e sensores",
+    "alunos": [
+      "Daniel Moraes Cardoso"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Compatibilidade Eletromagnética",
+      "Blindagem Eletromagnética",
+      "Sensores",
+      "Dispositivos Móveis"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Data Gatekeeper em arquitetura Lakehouse: um pipeline automatizado para garantia de qualidade em ambientes de MLOps",
+    "alunos": [
+      "Matheus Henrique Silva Palhão",
+      "Gustavo Cruz de Alencar"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Engenharia de Dados",
+      "Lakehouse",
+      "Qualidade de Dados",
+      "Pipelines de Dados",
+      "MLOps"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Desenvolvimento de um carregador inteligente com controle adaptativo para baterias de íons de lítio",
+    "alunos": [
+      "João Vinícius Calgaroto Ferreira",
+      "Carlos Eduardo Monteiro Ribeiro"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Eletrônica",
+      "Controle Adaptativo",
+      "Carregamento de Baterias",
+      "Baterias de Íons de Lítio"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Desenvolvimento de um sistema de gestão de recursos humanos",
+    "alunos": [
+      "Karla Silva de Oliveira",
+      "Taynara Sales dos Santos",
+      "Carla Gabriela Adegas"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas de Informação",
+      "Gestão de Recursos Humanos",
+      "Desenvolvimento de Software"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Desenvolvimento de uma aplicação mobile para educação e controle financeiro voltado à terceira idade",
+    "alunos": [
+      "Kelvin Elizeu Ferreira Alves",
+      "Nathanaely Raquel Leandro Mendes"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Aplicativos Móveis",
+      "Educação Financeira",
+      "Inclusão Digital",
+      "Terceira Idade"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Desenvolvimento e otimização de um veículo aéreo não tripulado com sistema de controle PID para estabilização de voo",
+    "alunos": [
+      "Raúl Venâncio de Oliveira",
+      "Quévelin Silva dos Santos"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas de Controle",
+      "Controle PID",
+      "Veículos Aéreos Não Tripulados (VANT)",
+      "Estabilização de Voo"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Gerenciamento de controle de estoque",
+    "alunos": [
+      "Phelipe Freitas Lopes da Silva",
+      "João Pedro de Lima Rodrigues Ferro",
+      "Lucas Vinícius Gabrielli"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas de Informação",
+      "Controle de Estoque"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "IA para fluxo de caixa para rede de barbearias",
+    "alunos": [
+      "Jabes Candido da Silva",
+      "Thiago Coradello de Souza"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Inteligência Artificial",
+      "Fluxo de Caixa",
+      "Gestão Financeira"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "RHSmart: desenvolvimento de um sistema web para gestão de recursos humanos",
+    "alunos": [
+      "Ingridy das Neves Camargos",
+      "Richard de Souza"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Desenvolvimento Web",
+      "Gestão de Recursos Humanos"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Usabilidade em software de ilustração digital: redução da carga cognitiva com heurísticas de Nielsen",
+    "alunos": [
+      "Leonardo Pereira Ramos",
+      "Pablo Alberto Rodrigues"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Interação Humano-Computador",
+      "Usabilidade",
+      "Carga Cognitiva",
+      "Heurísticas de Nielsen"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Automação Financeira e Comercial para Pequenos Negócios: Um Sistema Integrado de Vendas e Gestão Financeira",
+    "alunos": [
+      "Matheus Henrique Santos Pereira",
+      "Kelly Cristina de Oliveira"
+    ],
+    "cursos": [
+      "Sistemas de Informação",
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Automação Comercial",
+      "Gestão Financeira",
+      "Sistemas Integrados",
+      "Gestão de Vendas"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Facilita RH: Software para gestão dos funcionários da empresa e para o funcionário criar o seu fluxo de desenvolvimento",
+    "alunos": [
+      "Vitor Rodrigues de Oliveira",
+      "Gustavo Diniz Bezerra",
+      "Guilherme de Almeida Santos"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Gestão de Recursos Humanos",
+      "Desenvolvimento de Software",
+      "Desenvolvimento Profissional"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Implementação de Robôs Autônomos para Otimização do Transporte de Materiais em Ambientes Escolares",
+    "alunos": [
+      "Guilherme Paulino Gigov",
+      "Gustavo Rodrigues Ligeiro",
+      "Filipe Nogueira da Silva"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Robótica Móvel",
+      "Robôs Autônomos",
+      "Logística Interna",
+      "Transporte de Materiais"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Monitoramento da Saúde Digital: A Integração de Smartwatches como Ferramenta Tecnológica",
+    "alunos": [
+      "Elthon dos Santos Migotto",
+      "Matheus Siqueira Sordi",
+      "Eduardo Alexandre Pozzobom",
+      "Vitor Pessoa Domingues"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Tecnologia Vestível",
+      "Smartwatches",
+      "Saúde Digital",
+      "Monitoramento de Saúde"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Sistema Integrado para Gestão e Comercialização de Eventos com Emissão de Ingressos Digitais",
+    "alunos": [
+      "André de Souza Maciel",
+      "Victor Pires e Silva",
+      "Marcos Gabriel Moreira Felipe"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas Integrados",
+      "Gestão de Eventos",
+      "Comercialização",
+      "Ingressos Digitais"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "A importância do Business Intelligence para Otimização de processos e os benefícios da Automação de Relatórios para a organização",
+    "alunos": [
+      "Daniel Reis Feitosa"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Business Intelligence",
+      "Automação de Relatórios",
+      "Otimização de Processos"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Adequação da infraestrutura de TI das empresas em compliance a LGPD",
+    "alunos": [
+      "Henrique Chiararia de Mello",
+      "Glória Paes Delatore Vieira de Almeida"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "LGPD",
+      "Infraestrutura de TI",
+      "Conformidade Regulatória",
+      "Privacidade de Dados"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Aumentando o ROI em Marketing através do uso de Aprendizado Profundo: Uma Análise Empírica",
+    "alunos": [
+      "Rideu Santos Barros da Silva",
+      "Wesley Ferreira de Macedo",
+      "Thalissa Mariana de Oliveira Faria",
+      "Andre Santos Barros da Silva",
+      "Mateus de Oliveira Silva",
+      "Camila Giacomo de Oliveira",
+      "Maria Lucia Helena Almeida Gonsalves",
+      "David Oliveira Lorente"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Deep Learning",
+      "Marketing",
+      "Retorno sobre Investimento (ROI)"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Comparação da eficácia de bibliotecas Python para manipulação e análise de dados",
+    "alunos": [
+      "Paulo Sérgio Alexandrino da Silva",
+      "Eduardo Principe Lima",
+      "Gabriel Ranulfo Branquinho Cirillo",
+      "Ricardo Taniguti",
+      "Juliane Felipe Oliveira",
+      "Nayton Sanches Barbosa",
+      "Gláucia Regina Machado Brito",
+      "Camila Regina M V Santos C Carvalho de Oliveira"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Ciência de Dados",
+      "Python",
+      "Manipulação de Dados",
+      "Análise de Dados",
+      "Comparação de Bibliotecas"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Desenvolvimento do aplicativo Teca Web",
+    "alunos": [
+      "Geovanni Evangelista dos Santos",
+      "Luana Cristina Soares da Silva",
+      "Nicolas de Queiroz Cipriano",
+      "Jessica Oliveira Schmitz",
+      "Claudio Lanzetti Amador",
+      "Janaina Santos de Araujo"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Desenvolvimento Web",
+      "Aplicações Web"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Plano de projeto de adequação de uma estamparia de metais à LGPD",
+    "alunos": [
+      "Tiago Gomes da Paz",
+      "Suellen Aparecida Sanches",
+      "Luciano Severino da Silva",
+      "Evandro Del Bianco",
+      "Vagner Danilo David",
+      "Paulo Henrique Barcelos Spanguero",
+      "Thiago Cremonez Castro"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "LGPD",
+      "Governança de Dados",
+      "Privacidade de Dados",
+      "Adequação Regulatória"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2022,
+    "titulo": "Criptografia ponta a ponta em transmissão de dados",
+    "alunos": [
+      "Rodrigo Vieira de Matos",
+      "Esdras Neres Carneiro",
+      "César Augusto Barros"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Criptografia Ponta a Ponta",
+      "Cibersegurança",
+      "Transmissão de Dados"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2022,
+    "titulo": "Kanban: utilização na educação visando a organização e priorização de atividades acadêmicas",
+    "alunos": [
+      "Gregory Klauss Almeida Ávila Osório",
+      "Giovani de Oliveira",
+      "Lucas Rodrigues Portes"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Tecnologia Educacional",
+      "Kanban",
+      "Gestão de Atividades Acadêmicas"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2016,
+    "titulo": "RECONHECIMENTO AUTOMÁTICO DAS CONFIGURAÇÕES DE MÃO DA LÍNGUA BRASILEIRA DE SINAIS UTILIZANDO O CLASSIFICADOR DE NOVIDADES",
+    "alunos": [
+      "Bárbara Lobato dos Santos"
+    ],
+    "cursos": [
+      "Engenharia da Computação"
+    ],
+    "instituicao": "UFAM",
+    "temas": [
+      "Visão Computacional",
+      "Libras",
+      "Reconhecimento de Configurações de Mão",
+      "Classificação de Novidades"
+    ],
+    "link": null
+  }
+]

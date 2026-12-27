@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio acadêmico de Robson Silva de Souza: pesquisa, ensino, formação, extensão e trajetória profissional.">
+    <title>Robson Silva de Souza</title>
+    <meta property="og:title" content="Robson Silva de Souza">
+    <meta property="og:description" content="Portfólio acadêmico de Robson Silva de Souza: pesquisa, ensino, formação, extensão e trajetória profissional.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Robson Silva de Souza">
+    <!-- Após publicação, adicionar og:url e og:image com URLs absolutas.
+         Imagem pronta: imagens/og-preview.png -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <script>
+        (() => {
+            let tema;
+            try { tema = localStorage.getItem("tema"); } catch {}
+            if (tema !== "escuro" && tema !== "claro") {
+                tema = window.matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+            }
+            document.documentElement.dataset.tema = tema;
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="navegacao">
+            <a class="marca" href="#inicio">Robson Souza</a>
+            <nav id="menu" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#formacao">Formação</a>
+                <a href="#pesquisa">Pesquisa</a>
+                <a href="publicacoes.html">Publicações</a>
+                <a href="#ensino">Ensino</a>
+                <a href="orientacoes.html">Orientações</a>
+                <a href="bancas.html">Bancas</a>
+                <a href="#extensao">Extensão</a>
+            </nav>
+            <div class="acoes">
+                <button id="tema" type="button" aria-label="Alternar tema">☾</button>
+                <button id="menu-mobile" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="perfil">
+            <div class="foto-perfil" id="foto-perfil">
+                <img src="imagens/perfil.webp" alt="Robson Silva de Souza" id="retrato" onerror="this.hidden=true;document.getElementById('foto-iniciais').hidden=false;this.parentElement.classList.add('sem-foto')">
+                <span id="foto-iniciais" hidden aria-hidden="true">RS</span>
+            </div>
+            <h2>Robson Silva de Souza</h2>
+            <p class="profissao">Professor universitário e pesquisador</p>
+            <p class="bio">Engenharia de Computação · Inteligência Artificial · Tecnologias Assistivas</p>
+            <p class="localizacao">UNASP — campus Hortolândia</p>
+            <hr>
+            <a class="link-perfil" href="https://lattes.cnpq.br/6520605275818926" target="_blank" rel="noopener noreferrer">Currículo Lattes ↗</a>
+            <a class="link-perfil" href="mailto:robsonnddesouza@gmail.com">E-mail</a>
+            <a class="link-perfil" href="https://www.linkedin.com/in/robson-souza-70a30183/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="link-perfil" href="#formacao">Formação acadêmica</a>
+            <a class="link-perfil" href="publicacoes.html">Publicações</a>
+            <a class="link-perfil" href="#ensino">Atuação docente</a>
+        </aside>
+
+        <main>
+            <section id="inicio">
+                <h1>Sobre mim</h1>
+                <p>Sou professor do Centro Universitário Adventista de São Paulo (UNASP), campus Hortolândia, nos cursos de Engenharia de Computação e Sistemas de Informação.</p>
+                <p>Possuo graduação em Engenharia Mecatrônica pela Universidade do Estado do Amazonas (UEA, 2013), mestrado em Engenharia Elétrica pela Universidade Federal do Amazonas (UFAM, 2015), doutorado em Engenharia Elétrica, na área de Engenharia de Computação, pela Universidade Estadual de Campinas (UNICAMP, 2023), e especialização em Processos Didático-Pedagógicos para a Educação a Distância pela Universidade Virtual do Estado de São Paulo (UNIVESP, 2024).</p>
+                <p>Minhas atividades de pesquisa e ensino abrangem inteligência artificial, aprendizado de máquina, visão computacional, processamento de imagens, sistemas embarcados, robótica e tecnologias assistivas.</p>
+                <div class="indicadores" aria-label="Indicadores acadêmicos">
+                    <a class="indicador" href="orientacoes.html"><strong data-total="tcc">—</strong><span>TCCs orientados</span></a>
+                    <a class="indicador" href="orientacoes.html"><strong data-total="alunos">—</strong><span>Orientações individuais de TCC</span></a>
+                    <a class="indicador" href="publicacoes.html"><strong data-total="publicacoes">—</strong><span>Publicações científicas</span></a>
+                    <a class="indicador" href="orientacoes.html#ic"><strong data-total="ic">—</strong><span>Iniciações científicas em andamento</span></a>
+                </div>
+            </section>
+
+            <section id="formacao">
+                <h2>Formação acadêmica</h2>
+                <div class="formacao-item">
+                    <span class="ano">2024</span>
+                    <div>
+                        <h3>Especialização em Processos Didático-Pedagógicos para a Educação a Distância</h3>
+                        <p>Universidade Virtual do Estado de São Paulo (UNIVESP)</p>
+                        <span>2022–2024</span>
+                        <p>Trabalho: EAD e a aprendizagem baseada em problemas como método de preparação de alunos de computação para o mercado de trabalho.</p>
+                    </div>
+                </div>
+                <div class="formacao-item">
+                    <span class="ano">2023</span>
+                    <div>
+                        <h3>Doutorado em Engenharia Elétrica</h3>
+                        <p>Universidade Estadual de Campinas (UNICAMP)</p>
+                        <span>2017–2023 · Área: Engenharia de Computação</span>
+                        <p>Tese: Reconhecimento Automático de Sinalização Contínua de Língua de Sinais.</p>
+                    </div>
+                </div>
+                <div class="formacao-item">
+                    <span class="ano">2015</span>
+                    <div>
+                        <h3>Mestrado em Engenharia Elétrica</h3>
+                        <p>Universidade Federal do Amazonas (UFAM)</p>
+                        <span>2013–2015</span>
+                        <p>Dissertação: Reconhecimento das configurações de mão da língua brasileira de sinais LIBRAS em imagens de profundidade através da análise de componentes principais e do classificador k-vizinhos mais próximos.</p>
+                    </div>
+                </div>
+                <div class="formacao-item">
+                    <span class="ano">2013</span>
+                    <div>
+                        <h3>Graduação em Engenharia Mecatrônica</h3>
+                        <p>Universidade do Estado do Amazonas (UEA)</p>
+                        <span>2008–2013</span>
+                        <p>Trabalho de conclusão: Reconhecimento de Gestos da LIBRAS utilizando Redes Neurais Artificiais.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="pesquisa">
+                <h2>Pesquisa</h2>
+                <h3>Áreas de interesse</h3>
+                <div class="etiquetas">
+                    <span>Inteligência Artificial</span>
+                    <span>Aprendizado de Máquina</span>
+                    <span>Processamento de Imagens</span>
+                    <span>Visão Computacional</span>
+                    <span>Tecnologias Assistivas</span>
+                    <span>Redes de Computadores</span>
+                    <span>Sistemas Embarcados</span>
+                    <span>Robótica</span>
+                    <span>Computação Gráfica</span>
+                </div>
+                <h3>Grupos de pesquisa</h3>
+                <ul>
+                    <li>Laboratório de Simulações e Inteligência Computacional — UNASP (desde 2026).</li>
+                    <li>Gestão e Tecnologia — UNASP (desde 2023).</li>
+                    <li>Tecnologia Assistiva para Surdos (TAS) — UNICAMP (2022–2026, registro no DGP/CNPq).</li>
+                    <li>Grupo de Pesquisa em Reconhecimento de Padrões e Otimização — UFAM (até 2014 como estudante; 2016–2018 como pesquisador).</li>
+                </ul>
+            </section>
+
+            <section id="publicacoes">
+                <h2>Publicações</h2>
+                <p class="nota"><span data-total="periodicos">—</span> artigos em periódicos · <span data-total="anais">—</span> trabalhos em anais de eventos.</p>
+                <div id="pub-destaques"></div>
+                <p><strong>Premiação:</strong> Best Paper Award — HEALTHINFO 2021, IARIA.</p>
+                <a class="link-destaque" href="publicacoes.html">Consultar todas as publicações →</a>
+            </section>
+
+            <section id="ensino">
+                <h2>Ensino e atuação profissional</h2>
+                <p class="nota">Docência universitária desde 2021 · 17 disciplinas diferentes na relação abaixo.</p>
+                <h3>UNASP — Centro Universitário Adventista de São Paulo</h3>
+                <p>Professor universitário desde 2021 nos cursos de Engenharia de Computação e Sistemas de Informação, com atuação também em Tecnologia em Análise e Desenvolvimento de Sistemas.</p>
+                <h3>Disciplinas ministradas</h3>
+                <ul>
+                    <li>Inteligência Artificial; Inteligência Artificial e Automação.</li>
+                    <li>Processamento de Imagens e Visão Computacional; Processamento de Sinais.</li>
+                    <li>Eletrônica Analógica I e II; Micro e Nanoeletrônica.</li>
+                    <li>Redes de Computadores; Administração de Redes; Sistemas Distribuídos.</li>
+                    <li>Sistemas Embarcados; Robótica; Sistemas Operacionais.</li>
+                    <li>Arquitetura e Organização de Computadores; Computação Gráfica.</li>
+                    <li>Linguagens Formais e Autômatos; Tópicos Avançados em Sistemas de Informação.</li>
+                </ul>
+                <h3>UNIVESP — Universidade Virtual do Estado de São Paulo</h3>
+                <p>Bolsista de mediação didático-pedagógica entre 2022 e 2024, com atuação em disciplinas de graduação a distância e acompanhamento acadêmico.</p>
+            </section>
+
+            <section id="orientacoes">
+                <h2>Orientações e bancas</h2>
+                <div class="cards duas">
+                    <article class="card">
+                        <h3>Orientações de TCC</h3>
+                        <p><strong data-total="tcc">—</strong> projetos distintos · <strong data-total="alunos">—</strong> registros individuais.</p>
+                        <a class="link-destaque" href="orientacoes.html">Consultar trabalhos e temas →</a>
+                    </article>
+                    <article class="card">
+                        <h3>Bancas examinadoras</h3>
+                        <p><strong data-total="bancas">—</strong> trabalhos distintos · <strong data-total="bancaRegistros">—</strong> registros individuais.</p>
+                        <a class="link-destaque" href="bancas.html">Consultar bancas →</a>
+                    </article>
+                </div>
+            </section>
+
+            <section id="extensao">
+                <h2>Projetos de extensão</h2>
+                <article class="card">
+                    <h3>UNASPython</h3>
+                    <p>2024–atual · Responsável pelo projeto</p>
+                    <p>Ensino de lógica de programação, Python e suas aplicações para adolescentes e jovens da comunidade de Hortolândia, com atividades teóricas e práticas voltadas ao pensamento computacional.</p>
+                </article>
+                <article class="card espaco">
+                    <h3>Projeto de nivelamento em Matemática Básica na Moradia Estudantil da Unicamp</h3>
+                    <p>2026 · Integrante do projeto · Concluído</p>
+                    <p>Atividades de nivelamento em matemática voltadas à formação acadêmica e à permanência estudantil, realizadas de 4 de julho a 20 de setembro de 2026, com apoio da ProEEC/UNICAMP.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+    <footer>
+        <p>© <span id="ano-atual"></span> Robson Silva de Souza</p>
+        <div class="contatos-rodape">
+            <a href="mailto:robsonnddesouza@gmail.com">E-mail</a>
+            <a href="https://www.linkedin.com/in/robson-souza-70a30183/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://lattes.cnpq.br/6520605275818926" target="_blank" rel="noopener noreferrer">Currículo Lattes ↗</a>
+        </div>
+    </footer>
+</body>
+</html>

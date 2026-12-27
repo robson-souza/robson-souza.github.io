@@ -1,0 +1,9 @@
+Atualização 4.1 — ajustes de conteúdo
+
+1. Faça backup da pasta MeuSite antes de substituir arquivos.
+2. Copie dados/bancas.json e dados/orientacoes.json para a pasta dados do seu site.
+3. Os quatro HTMLs removem as notas de atualização do Lattes. Se você já modificou os HTMLs localmente (Google Analytics, imagem etc.), NÃO os substitua. Em vez disso, procure por 23/12/2026 e apague apenas o parágrafo <p class="nota">...</p> correspondente. Opcionalmente, em orientacoes.html mantenha a nota "Temas identificados nos títulos e nos resumos dos trabalhos disponíveis." e em bancas.html "Temas identificados nos títulos dos trabalhos."
+4. Abra pelo Live Server e atualize o navegador (Ctrl+F5).
+
+O script.js, style.css, imagens, ic.json e publicacoes.json não foram alterados.
+Os 12 links de orientações foram consultados e os resumos dos PDFs utilizados. Os demais temas foram refinados a partir dos títulos, sem inferir ferramentas ou algoritmos não confirmados.

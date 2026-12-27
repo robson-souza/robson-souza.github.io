@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artigos científicos e trabalhos publicados em anais de eventos por Robson Silva de Souza.">
+    <title>Publicações | Robson Silva de Souza</title>
+    <meta property="og:title" content="Publicações | Robson Silva de Souza">
+    <meta property="og:description" content="Artigos científicos e trabalhos publicados em anais de eventos por Robson Silva de Souza.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Robson Silva de Souza">
+    <!-- Após publicação, adicionar og:url e og:image com URLs absolutas.
+         Imagem pronta: imagens/og-preview.png -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <script>
+        (() => {
+            let tema;
+            try { tema = localStorage.getItem("tema"); } catch {}
+            if (tema !== "escuro" && tema !== "claro") {
+                tema = window.matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+            }
+            document.documentElement.dataset.tema = tema;
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-pagina="publicacoes">
+    <header class="cabecalho">
+        <div class="navegacao">
+            <a class="marca" href="index.html#inicio">Robson Souza</a>
+            <nav id="menu" aria-label="Navegação principal">
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#formacao">Formação</a>
+                <a href="index.html#pesquisa">Pesquisa</a>
+                <a href="publicacoes.html" aria-current="page">Publicações</a>
+                <a href="index.html#ensino">Ensino</a>
+                <a href="orientacoes.html">Orientações</a>
+                <a href="bancas.html">Bancas</a>
+                <a href="index.html#extensao">Extensão</a>
+            </nav>
+            <div class="acoes">
+                <button id="tema" type="button" aria-label="Alternar tema">☾</button>
+                <button id="menu-mobile" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    
+    <main class="pagina-catalogo">
+        <a class="voltar" href="index.html">← Início</a>
+        <h1>Publicações</h1>
+        <p>Artigos em periódicos e trabalhos completos publicados em anais de eventos.</p>
+        <div class="indicadores indicadores-catalogo">
+            <div class="indicador"><strong id="pub-total">—</strong><span>Publicações</span></div>
+            <div class="indicador"><strong id="pub-periodicos">—</strong><span>Artigos em periódicos</span></div>
+            <div class="indicador"><strong id="pub-anais">—</strong><span>Trabalhos em anais</span></div>
+        </div>
+        <section>
+            <h2>Produção bibliográfica</h2>
+            <div class="filtros filtros-publicacoes">
+                <label class="campo busca">Pesquisar<input id="pub-busca" type="search" placeholder="Título, autor ou veículo"></label>
+                <label class="campo">Ano<select id="pub-ano"><option value="">Todos</option></select></label>
+                <label class="campo">Tipo<select id="pub-tipo"><option value="">Todos</option></select></label>
+                <button id="pub-limpar" class="limpar" type="button">Limpar filtros</button>
+            </div>
+            <p class="nota resultado" id="pub-resultado" aria-live="polite">Carregando publicações…</p>
+            <div id="pub-lista"></div>
+        </section>
+    </main>
+    <footer>
+        <p>© <span id="ano-atual"></span> Robson Silva de Souza</p>
+        <div class="contatos-rodape">
+            <a href="mailto:robsonnddesouza@gmail.com">E-mail</a>
+            <a href="https://www.linkedin.com/in/robson-souza-70a30183/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://lattes.cnpq.br/6520605275818926" target="_blank" rel="noopener noreferrer">Currículo Lattes ↗</a>
+        </div>
+    </footer>
+</body>
+</html>

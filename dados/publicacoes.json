@@ -1,0 +1,172 @@
+[
+  {
+    "ano": 2022,
+    "tipo": "Periódico",
+    "titulo": "Automatic Recognition of Continuous Sign Language for Public Services",
+    "autores": "SOUZA, R. S.; DE MARTINO, J. M.; MARQUES, J. G. T.; SILVA, I. R.",
+    "veiculo": "International Journal on Advances in Intelligent Systems, v. 15, p. 71–82",
+    "link": "https://www.thinkmind.org/articles/intsys_v15_n12_2022_7.pdf",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2017,
+    "tipo": "Periódico",
+    "titulo": "A fully automatic method for recognizing hand configurations of Brazilian sign language",
+    "autores": "COSTA FILHO, C. F. F.; SOUZA, R. S.; SANTOS, J. R.; SANTOS, B. L.; COSTA, M. G. F.",
+    "veiculo": "Research on Biomedical Engineering, v. 33, n. 1, p. 78–89",
+    "link": "https://doi.org/10.1590/2446-4740.03816",
+    "doi": "10.1590/2446-4740.03816",
+    "premio": null
+  },
+  {
+    "ano": 2026,
+    "tipo": "Anais de evento",
+    "titulo": "Análise de logs em servidores Java: detecção de anomalias e comportamentos maliciosos",
+    "autores": "VIANA, J. L. G.; PEINADO, L. S.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1364742-analise-de-logs-em-servidores-java--deteccao-de-anomalias-e-comportamentos-maliciosos/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2026,
+    "tipo": "Anais de evento",
+    "titulo": "BusSense: acessibilidade no transporte público para pessoas cegas",
+    "autores": "GOMES, M. F. S.; ROCHA, C. F.; PARENTE, V. G. N.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1364933-bussense--acessibilidade-no-transporte-publico-para-pessoas-cegas/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2026,
+    "tipo": "Anais de evento",
+    "titulo": "Sistema inteligente para avaliação de exercícios de academia com MediaPipe e Machine Learning",
+    "autores": "ALMEIDA, G. S. V.; RIBEIRO, L. L.; NASCIMENTO, G. B. B.; LENCIO, Y. E.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1365056-sistema-inteligente-para-avaliacao-de-exercicios-de-academia-com-mediapipe-e-machine-learning/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Aplicação da internet das coisas para gerenciamento inteligente de dispositivos eletrônicos",
+    "autores": "SPROESSER, E. C.; FURTADO, E. A.; LIMA, V. C. G.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955002-aplicacao-da-internet-das-coisas-para-gerenciamento-inteligente-de-dispositivos-eletronicos/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Aplicativo web para mapear entidades relacionadas ao cuidado animal",
+    "autores": "SILVA, A. P. M.; OLIVEIRA, C.; OLIVEIRA, E. A.; GEISSE, H. J. S.; GEISSE, L. E. S.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955629-aplicativo-web-para-mapear-entidades-relacionadas-ao-cuidado-animal/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Desenvolvimento de um aplicativo de gestão financeira para melhoria do controle e organização das finanças pessoais",
+    "autores": "COLLADO, G. H. G.; PANIZO, J. V.; CARMO, M. D.; LOPES, R. N.; FERNANDES, V. M. A.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955578-desenvolvimento-de-um-aplicativo-de-gestao-financeira-para-melhoria-do-controle-e-organizacao-das-financas-pessoa/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "NUTRI AI - Software nutricional",
+    "autores": "CARVALHO, L.; BIZUTTI, I. A.; SANTOS, I. G. B.; SOUZA, O. A. B.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/957621-nutri-ai---software-nutricional/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Recurso computacional pedagógico para aprendizagem de circuitos elétricos por alunos de nível superior",
+    "autores": "MACHADO FILHO, E. S.; PAULA, D.; NOGUEIRA, F.; SUGA, T. M.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/956028-recurso-computacional-pedagogico-para-aprendizagem-de-circuitos-eletricos-por-alunos-de-nivel-superior/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Tecnologia vestível para segurança residencial: notificação de vazamento de GLP em smartwatches",
+    "autores": "LOPES, E. S.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/956463-tecnologia-vestivel-para-seguranca-residencial--notificacao-de-vazamento-de-glp-em-smartwatches/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2025,
+    "tipo": "Anais de evento",
+    "titulo": "Transformers na condução autônoma: estado da arte na detecção de objetos 3D",
+    "autores": "BATISTA, E. O.; CARVALHO, V. R.; COLQUE, F. A.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955650-transformers-na-conducao-autonoma--estado-da-arte-na-deteccao-de-objetos-3d/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2024,
+    "tipo": "Anais de evento",
+    "titulo": "Estudo de diferentes técnicas de detecção de intrusão em ambientes de rede",
+    "autores": "LOPES, D. R. S.; MENDES, R. P.; NASCIMENTO, R. M. T.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/iiienaiceducacaoadventista/724700-estudo-de-diferentes-tecnicas-de-deteccao-de-intrusao-em-ambientes-de-rede/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2024,
+    "tipo": "Anais de evento",
+    "titulo": "Software de assistência ao daltonismo",
+    "autores": "MOURA, M. M.; SILVA, L. M.; SOUZA, R. E. S.; SOUZA, R. S.",
+    "veiculo": "Anais do Encontro Nacional de Inovação e Ciência (ENAIC) da Educação Adventista",
+    "link": "https://eventos.unasp.edu.br/anais/iiienaiceducacaoadventista/727650-software-de-assistencia-ao-daltonismo/",
+    "doi": null,
+    "premio": null
+  },
+  {
+    "ano": 2021,
+    "tipo": "Anais de evento",
+    "titulo": "Automatic Recognition of Continuous Signing of Brazilian Sign Language for Medical Interview",
+    "autores": "SOUZA, R. S.; DE MARTINO, J. M.; MARQUES, J. G. T.; SILVA, I. R.",
+    "veiculo": "HEALTHINFO 2021, p. 41–46",
+    "link": "https://www.thinkmind.org/articles/healthinfo_2021_1_80_80045.pdf",
+    "doi": null,
+    "premio": "Best Paper Award"
+  },
+  {
+    "ano": 2016,
+    "tipo": "Anais de evento",
+    "titulo": "A new method for recognizing hand configurations of Brazilian gesture language",
+    "autores": "COSTA FILHO, C. F. F.; DOS SANTOS, B. L.; DE SOUZA, R. S.; DOS SANTOS, J. R.; COSTA, M. G. F.",
+    "veiculo": "IEEE EMBC 2016, p. 3829–3834",
+    "link": "https://doi.org/10.1109/EMBC.2016.7591563",
+    "doi": "10.1109/EMBC.2016.7591563",
+    "premio": null
+  },
+  {
+    "ano": 2015,
+    "tipo": "Anais de evento",
+    "titulo": "Uma proposta de reconhecimento automático das configurações de mãos de libras da língua brasileira de sinais em imagens de profundidade",
+    "autores": "SOUZA, R. S.; COSTA FILHO, C. F. F.; COSTA, M. G. F.",
+    "veiculo": "VII Simpósio de Instrumentação e Imagens Médicas, p. 121–124",
+    "link": null,
+    "doi": null,
+    "premio": null
+  }
+]

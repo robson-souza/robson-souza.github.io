@@ -1,0 +1,450 @@
+[
+  {
+    "ano": 2026,
+    "titulo": "Análise e monitoramento do consumo de energia elétrica por meio de dados coletados via dispositivos IoT",
+    "alunos": [
+      "Felipe Oliveira da Costa",
+      "Vitoria Izaine dos Santos Quintanilha",
+      "Heitor Augusto Simões Bello"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "IoT",
+      "Monitoramento Energético",
+      "Aquisição de Dados",
+      "Consumo de Energia Elétrica"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Bolha: hub de automação residencial com processamento local de comandos de voz baseado em ESP32",
+    "alunos": [
+      "Lucas Lotti Menezes",
+      "Jefté Sousa Rodrigues"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas Embarcados",
+      "ESP32",
+      "Automação Residencial",
+      "Comandos de Voz",
+      "Processamento Local"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "Data Gatekeeper em arquitetura Lakehouse: um pipeline automatizado para garantia de qualidade de dados",
+    "alunos": [
+      "Matheus Henrique Silva Palhão",
+      "Gustavo Cruz de Alencar"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Engenharia de Dados",
+      "Lakehouse",
+      "Qualidade de Dados",
+      "Pipelines de Dados"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "DESENVOLVIMENTO DE UM SISTEMA DE CONTROLE REMOTO PARA VEÍCULO ROBÓTICO 4WD VIA WI-FI COM APLICATIVO ANDROID UTILIZANDO ESP32",
+    "alunos": [
+      "Sara Andrade de Barros",
+      "Victor Henrique de Paula",
+      "Gilberto Guedes Franco Junior"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Robótica Móvel",
+      "ESP32",
+      "Controle Remoto",
+      "Wi-Fi",
+      "Android"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2026,
+    "titulo": "FarmaConnect: aplicativo para automação de etiquetas via QR Code e Bluetooth",
+    "alunos": [
+      "Murilo Blumer Rios",
+      "Eduardo Abou Antoun"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Aplicativos Móveis",
+      "Automação de Etiquetas",
+      "QR Code",
+      "Bluetooth"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2025,
+    "titulo": "Análise de logs em servidores java: detecção de anomalias e comportamentos maliciosos",
+    "alunos": [
+      "Luiza Santos Peinado",
+      "Josué Ledo Gonçalves Viana"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Cibersegurança",
+      "Detecção de Anomalias",
+      "Análise de Logs",
+      "Java",
+      "Python"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1364742-analise-de-logs-em-servidores-java--deteccao-de-anomalias-e-comportamentos-maliciosos/"
+  },
+  {
+    "ano": 2025,
+    "titulo": "BusSense: Acessibilidade no Transporte Público para Pessoas Cegas",
+    "alunos": [
+      "Matheus Filipe da Silva Gomes",
+      "Cleiton Fratoni da Rocha",
+      "Vállery Gabriele Novo Parente"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Tecnologia Assistiva",
+      "Acessibilidade Digital",
+      "Inteligência Artificial",
+      "Geolocalização",
+      "Reconhecimento e Síntese de Voz"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1364933-bussense--acessibilidade-no-transporte-publico-para-pessoas-cegas/"
+  },
+  {
+    "ano": 2025,
+    "titulo": "Sistema Inteligente para Avaliação de Exercícios de Academia com MediaPipe e Machine Learning",
+    "alunos": [
+      "Guilherme Borges Barbosa do Nascimento",
+      "Gustavo Sulpino Vieira de Almeida",
+      "Lucas Lima Ribeiro",
+      "Yuri Eduardo Lencio"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Visão Computacional",
+      "Machine Learning",
+      "MediaPipe BlazePose",
+      "Vision Transformer (ViT)",
+      "Análise Postural"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/venaiceducacaoadventista/1365056-sistema-inteligente-para-avaliacao-de-exercicios-de-academia-com-mediapipe-e-machine-learning/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Aplicação da internet das coisas para gerenciamento inteligente de dispositivos eletrônicos",
+    "alunos": [
+      "Vinicius Cabral Gregório de Lima",
+      "Eric Almeida Furtado",
+      "Eberth Chaud Sproesser"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "IoT",
+      "Automação Residencial",
+      "Eficiência Energética",
+      "Sensores de Presença",
+      "Controle de Dispositivos"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955002-aplicacao-da-internet-das-coisas-para-gerenciamento-inteligente-de-dispositivos-eletronicos/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Aplicativo web para mapear entidades relacionadas ao cuidado animal",
+    "alunos": [
+      "Leonardo Ezequiel Sosa Geisse",
+      "Ana Paula Monge da Silva",
+      "Camila Oliveira de Souza",
+      "Hugo Joel Sosa Geisse",
+      "Eric Azevedo de Oliveira"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Desenvolvimento Web",
+      "Mapas Interativos",
+      "Proteção Animal",
+      "Informação Colaborativa"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955629-aplicativo-web-para-mapear-entidades-relacionadas-ao-cuidado-animal/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Desenvolvimento de um aplicativo de gestão financeira para melhoria do controle e organização das finanças pessoais",
+    "alunos": [
+      "Guilherme Henrique Gomes Collado",
+      "João Victor Panizo",
+      "Matheus D'Avilla do Carmo",
+      "Victor Manoel Alves Fernandes",
+      "Ryan Nicolau Lopes"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Gestão Financeira",
+      "Aplicativos",
+      "Fluxo de Caixa",
+      "Visualização de Dados",
+      "Planejamento Financeiro"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955578-desenvolvimento-de-um-aplicativo-de-gestao-financeira-para-melhoria-do-controle-e-organizacao-das-financas-pessoa/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "NUTRI AI - Software nutricional",
+    "alunos": [
+      "Igor Augusto Bizutti",
+      "Lucas Vinícius de Paula Carvalho",
+      "Izauir Guilherme Bernardo dos Santos",
+      "Otávio Augusto Beividas de Souza"
+    ],
+    "cursos": [
+      "Sistemas de Informação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Inteligência Artificial",
+      "Nutrição Personalizada",
+      "Integração de APIs",
+      "Desenvolvimento de Software"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/957621-nutri-ai---software-nutricional/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Recurso computacional pedagógico para aprendizagem de circuitos elétricos por alunos de nível superior",
+    "alunos": [
+      "Filipe Nogueira Duarte",
+      "Genildo Santos Machado Filho",
+      "Thomas Mikio Suga",
+      "Dailson de Paula"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Processamento de Imagens",
+      "Machine Learning",
+      "Redes Neurais Convolucionais (CNN)",
+      "Quality-Aware Template Matching (QATM)",
+      "Reconhecimento de Componentes Eletrônicos"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/956028-recurso-computacional-pedagogico-para-aprendizagem-de-circuitos-eletricos-por-alunos-de-nivel-superior/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Tecnologia vestível para segurança residencial: notificação de vazamento de GLP em smartwatches",
+    "alunos": [
+      "Elis de Souza Lopes"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Sistemas Embarcados",
+      "ESP32",
+      "ESP-NOW",
+      "Tecnologia Vestível",
+      "Detecção de GLP"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/956463-tecnologia-vestivel-para-seguranca-residencial--notificacao-de-vazamento-de-glp-em-smartwatches/"
+  },
+  {
+    "ano": 2024,
+    "titulo": "Transformers na condução autônoma: estado da arte na detecção de objetos 3D",
+    "alunos": [
+      "Vinícius Rodrigues de Carvalho",
+      "Eduardo Oliveira Batista",
+      "Fernando Aramis Colque"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Deep Learning",
+      "Transformers",
+      "Detecção de Objetos 3D",
+      "Condução Autônoma",
+      "Benchmark nuScenes"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/enaic-educacao-adventista/955650-transformers-na-conducao-autonoma--estado-da-arte-na-deteccao-de-objetos-3d/"
+  },
+  {
+    "ano": 2023,
+    "titulo": "Aumentando o ROI em Marketing através do uso de Aprendizado Profundo: Uma Análise Empírica",
+    "alunos": [
+      "Rideu Santos Barros da Silva",
+      "Mateus de Oliveira Silva",
+      "Thalissa Mariana de Oliveira Faria",
+      "Camila Giacomo de Oliveira",
+      "Maria Lucia Helena Almeida Gonsalves",
+      "Wesley Ferreira de Macedo",
+      "Andre Santos Barros da Silva",
+      "David Oliveira Lorente"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Deep Learning",
+      "Marketing",
+      "Retorno sobre Investimento (ROI)"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Comparação da eficácia de bibliotecas Python para manipulação e análise de dados",
+    "alunos": [
+      "Eduardo Principe Lima",
+      "Juliane Felipe Oliveira",
+      "Nayton Sanches Barbosa",
+      "Gabriel Ranulfo Branquinho Cirillo",
+      "Paulo Sérgio Alexandrino da Silva",
+      "Gláucia Regina Machado Brito",
+      "Ricardo Taniguti",
+      "Camila Regina M V Santos C Carvalho de Oliveira"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Ciência de Dados",
+      "Python",
+      "Manipulação de Dados",
+      "Análise de Dados",
+      "Comparação de Bibliotecas"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Desenvolvimento do aplicativo Teca Web",
+    "alunos": [
+      "Nicolas de Queiroz Cipriano",
+      "Janaina Santos de Araujo",
+      "Claudio Lanzetti Amador",
+      "Geovanni Evangelista dos Santos",
+      "Jessica Oliveira Schmitz",
+      "Luana Cristina Soares da Silva"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "Desenvolvimento Web",
+      "Aplicações Web"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Estudo de diferentes técnicas de detecção de intrusão em ambientes de redes",
+    "alunos": [
+      "Rithielen Maria Teixeira do Nascimento",
+      "Dário Ribeiro dos Santos Lopes",
+      "Ricardo Pacheco Mendes"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Cibersegurança",
+      "Detecção de Intrusão (IDS)",
+      "Monitoramento de Redes",
+      "Nmap",
+      "OpenVAS"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/iiienaiceducacaoadventista/724700-estudo-de-diferentes-tecnicas-de-deteccao-de-intrusao-em-ambientes-de-rede/"
+  },
+  {
+    "ano": 2023,
+    "titulo": "Plano de projeto de adequação de uma estamparia de metais à LGPD",
+    "alunos": [
+      "Paulo Henrique Barcelos Spanguero",
+      "Evandro Del Bianco",
+      "Thiago Cremonez Castro",
+      "Tiago Gomes da Paz",
+      "Suellen Aparecida Sanches",
+      "Luciano Severino da Silva",
+      "Vagner Danilo David"
+    ],
+    "cursos": [
+      "Ciência de Dados"
+    ],
+    "instituicao": "UNIVESP",
+    "temas": [
+      "LGPD",
+      "Governança de Dados",
+      "Privacidade de Dados",
+      "Adequação Regulatória"
+    ],
+    "link": null
+  },
+  {
+    "ano": 2023,
+    "titulo": "Software de Assistência ao Daltonismo",
+    "alunos": [
+      "Marcos Menezes Moura",
+      "Richard Enrique dos Santos Souza",
+      "Luan Matos da Silva"
+    ],
+    "cursos": [
+      "Engenharia de Computação"
+    ],
+    "instituicao": "UNASP",
+    "temas": [
+      "Tecnologia Assistiva",
+      "Processamento de Imagens",
+      "Daltonismo (Deuteranopia)",
+      "Espaço de Cores Lab",
+      "OpenCV"
+    ],
+    "link": "https://eventos.unasp.edu.br/anais/iiienaiceducacaoadventista/727650-software-de-assistencia-ao-daltonismo/"
+  }
+]
