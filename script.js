@@ -184,21 +184,18 @@ async function iniciar() {
 iniciar();
 
 // ========================================
-// GOOGLE ANALYTICS 4 — DESENVOLVIMENTO
+// GOOGLE ANALYTICS 4
 // ========================================
 
 (function configurarAnalytics() {
 
     const GA_ID = "G-G7B9PFHEWM";
 
-    const ambienteLocal = [
-        "localhost",
-        "127.0.0.1",
-        "[::1]"
-    ].includes(window.location.hostname);
+    // Registra apenas acessos ao site publicado.
+    const ambienteProducao =
+        window.location.hostname === "robson-souza.github.io";
 
-    // Por enquanto, funciona apenas no ambiente local.
-    if (!ambienteLocal) {
+    if (!ambienteProducao) {
         return;
     }
 
@@ -217,10 +214,10 @@ iniciar();
 
     document.head.appendChild(script);
 
-    gtag("js", new Date());
+    window.gtag("js", new Date());
 
-    gtag("config", GA_ID, {
-        debug_mode: true,
+    window.gtag("config", GA_ID, {
+        debug_mode: false,
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
         page_location: window.location.origin +
